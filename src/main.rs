@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+#![deny(clippy::all)]
 //! preseed — multicall CLI over system backend(s).
 use std::env;
 use std::ffi::OsString;
