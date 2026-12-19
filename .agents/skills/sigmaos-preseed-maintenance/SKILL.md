@@ -1,6 +1,6 @@
 ---
 name: sigmaos-preseed-maintenance
-description: Maintain SigmaOS-preseed (system): Preseed
+description: "Maintain SigmaOS-preseed (system): Preseed"
 ---
 
 # SigmaOS-preseed Maintenance & Parity Skill
