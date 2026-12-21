@@ -1,6 +1,6 @@
 # SigmaOS-preseed
 
-- **Description:** Preseed
+- **Description:** Debian preseed/answer-file model — debconf-set-selections parsing
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~318 non-empty LOC
 - **Tests:** `tests/` present
