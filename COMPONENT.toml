@@ -7,7 +7,7 @@ description = "Debian preseed/answer-file model — debconf-set-selections parsi
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-preseed"]
 depends_on = []
 
 [maturity]
