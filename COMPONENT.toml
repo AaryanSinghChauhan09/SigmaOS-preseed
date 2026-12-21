@@ -3,7 +3,7 @@ name = "SigmaOS-preseed"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Preseed"
+description = "Debian preseed/answer-file model — debconf-set-selections parsing"
 upstream = []
 
 [contract]
