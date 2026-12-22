@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Preseed
+- **Description:** Debian preseed/answer-file model — debconf-set-selections parsing
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-preseed` · Version `0.1.0` · Kind `cloud` · Category `Cloud`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
