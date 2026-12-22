@@ -4,7 +4,7 @@ Preseed
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-preseed`
 - **Maturity:** Implemented
 - **Language:** rust
 
