@@ -1,0 +1,1 @@
+**SigmaOS-preseed** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-preseed) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-preseed/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
