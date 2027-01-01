@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: debian preseed/answer-file model and parser
- debian preseed/answer-file model and parser
+ SigmaOS component: debian preseed/answer-file model and parser
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
