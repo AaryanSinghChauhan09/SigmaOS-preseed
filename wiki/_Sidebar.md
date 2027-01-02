@@ -1,6 +1,7 @@
 ## SigmaOS-preseed
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-preseed — Development Plan
 - [preseed_Wiki](preseed_Wiki.md) — SigmaOS-preseed Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-preseed — Regression Matrix
 - [SIGMAOS-PRESEED_Wiki](SIGMAOS-PRESEED_Wiki.md) — SigmaOS-SigmaOS-preseed Component Wiki
