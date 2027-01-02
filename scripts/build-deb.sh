@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-preseed"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-preseed" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_preseed" \
         "${STAGE}/usr/bin/sigmaos-preseed"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-preseed/copyright"
